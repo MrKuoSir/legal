@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隐私政策 · 装修管家</title>
-<meta name="description" content="装修管家隐私政策：数据默认保存在设备本地，AI 功能只经代理转发必要文字。">
+<meta name="description" content="装修管家隐私政策：数据默认保存在设备本地，AI 功能只经代理把必要文字发给 DeepSeek。">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2ECE4">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1C1916">
 <meta name="color-scheme" content="light dark">
@@ -39,9 +39,14 @@
   .page { max-width: 720px; margin: 0 auto; padding: 40px 24px 56px; }
   .brand { margin: 0; font-size: 13px; letter-spacing: .08em; color: var(--muted); }
   h1 { margin: 8px 0 6px; font-size: 26px; line-height: 1.35; }
+  h2 { margin: 32px 0 10px; font-size: 18px; line-height: 1.45; }
   .meta { margin: 0 0 28px; padding-bottom: 20px; font-size: 13px; color: var(--muted); border-bottom: 1px solid var(--line); }
   p { margin: 0 0 16px; }
+  ul { margin: 0 0 16px; padding-left: 1.25em; }
+  li { margin: 0 0 8px; }
   strong { font-weight: 600; }
+  .note { font-size: 14px; color: var(--muted); }
+  a { color: inherit; text-decoration-color: var(--muted); text-underline-offset: 3px; }
   footer { margin-top: 36px; padding-top: 20px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
   footer a { color: inherit; text-underline-offset: 3px; }
 </style>
@@ -51,15 +56,117 @@
   <header>
     <p class="brand">装修管家</p>
     <h1>隐私政策</h1>
-    <p class="meta">最后更新：2026-11-06</p>
+    <p class="meta">最后更新：2026-11-26 · 生效日期：2026-11-26</p>
   </header>
 
   <section>
-    <p>本 App 是本地优先的装修预算与进度工具。项目、预算、任务、合同、付款记录、照片与联系人默认保存在你的设备上，我们不上传、不建立账号、不做广告追踪。</p>
-    <p>使用 AI 功能（预算建议、规格建议、名片识别、商品链接解析）时，相关文字（名片识别只发识别出的商家姓名/公司/电话，<strong>不发照片原图</strong>）会经我们的代理转发给第三方模型服务（火山方舟 / DeepSeek）以生成结果。请勿在 AI 输入中填写身份证号、银行卡号等敏感信息。你可以不使用 AI 功能，其余功能不受影响。</p>
-    <p>相机、相册、日历、通知权限仅在你主动使用对应功能时请求：相机/相册用于名片与现场照片，日历用于把付款和现场安排写入你的日历，通知用于付款到期与明日安排提醒。</p>
-    <p>删除项目、删除 App 或清除数据后，本地数据随之删除；已隔离的旧数据库文件保留在 App 沙盒内，供你反馈问题时导出。你可以通过 Gitee Issues 联系我们，申请导出或删除说明。</p>
-    <p>若政策有变，我们会在 App 内提示。</p>
+    <p>本 App「装修管家」是本地优先的装修预算、进度与商家管理工具。项目、预算、任务、合同、付款记录、照片与联系人默认只保存在你的设备上；我们不建立账号、不做广告追踪，也不把这些业务数据上传到自己的服务器。</p>
+    <p>只有当你<strong>主动使用 AI 功能</strong>时，本次处理所需的文字才会经我们的代理转发给 DeepSeek 生成结果；名片识别的照片原图不会上传。你可以不使用 AI 功能，其余功能不受影响。</p>
+  </section>
+
+  <section>
+    <h2>一、我们是谁</h2>
+    <p>本 App 由个人开发者（署名：郭先生，以下称「我们」）开发与运营，通过 Apple App Store 在中国大陆地区提供。本 App 没有账号体系，你不需要注册或登录。</p>
+    <p>个人信息处理者联系方式：邮箱 <a href="mailto:ialoe@163.com">ialoe@163.com</a>；问题反馈 <a href="https://gitee.com/mrkuosir/renovation/issues">gitee.com/mrkuosir/renovation/issues</a>。</p>
+  </section>
+
+  <section>
+    <h2>二、只在你设备本地处理的信息</h2>
+    <p>以下信息由 App 在你设备上创建、保存和使用，我们无法访问：</p>
+    <ul>
+      <li>项目信息：名称、户型、面积、装修风格或模式、开工与完工日期；</li>
+      <li>预算：分类、预算项、金额、采购与购买状态、付款计划与付款记录、变更日志；</li>
+      <li>进度：装修阶段、任务、排期与现场计划；</li>
+      <li>商家：合作商与联系人、比价选商记录、合同与合同附件；</li>
+      <li>照片：现场照片（预算项、合作商）与合同附件；</li>
+      <li>设置：通知偏好、界面偏好等。</li>
+    </ul>
+    <p>这些数据存放在 App 沙盒内（SwiftData 本地数据库与 Documents 下的照片/附件目录）。删除项目、删除项目内条目或删除 App，对应数据即被删除。</p>
+  </section>
+
+  <section>
+    <h2>三、只有你主动使用 AI 时才会发送的文字</h2>
+    <p>以下功能都要你点按后才联网，发送内容仅限本次处理所需，接收方为 <strong>DeepSeek（杭州深度求索人工智能基础技术研究有限公司）</strong>。请求经我们部署在阿里云函数计算上的代理转发；代理只做身份校验、限频与转发，不把请求内容写入数据库或日志。</p>
+    <ul>
+      <li><strong>预算分配</strong>：发送面积、装修风格或模式、总预算、分类与金额，用于生成或调整预算建议；</li>
+      <li><strong>定规格</strong>：发送该预算项的名称、金额、房间、计划数量与备注，用于给出「买多大 / 什么类型 / 几个」的规格建议；</li>
+      <li><strong>进场预填</strong>：发送该预算项的名称与阶段名称列表，用于预填进场安排；</li>
+      <li><strong>名片识别</strong>：文字识别（OCR）在设备本地完成，只把识别出的商家姓名/公司/电话等名片文字（含邮箱、地址、职位）发给 DeepSeek 做结构化提取，<strong>不发照片原图</strong>。</li>
+    </ul>
+    <p>AI 结果只作为建议展示，需要你确认后才会写入预算或合作商档案。我们不会把请求内容用于训练模型，也不会用于广告；第三方模型服务的处理同时受其自身服务条款与隐私政策约束。上述 AI 服务与代理目前均部署在中国境内。</p>
+    <p class="note">关于名片：本功能只处理合作商（装修公司、设计师、项目经理、材料商等）为便于商业联系而主动提供的名片信息，用于整理成<strong>你自己项目里</strong>的一条合作商记录，不作其他用途。App 不发送你本人的身份信息。</p>
+    <p>请勿在 AI 输入中填写身份证号、银行卡号、密码等敏感信息；AI 输出可能有误，涉及金额、合同与施工安全的内容请自行核实。</p>
+  </section>
+
+  <section>
+    <h2>四、商品链接解析（不是 AI）</h2>
+    <p>当你粘贴商品链接时，App 直接从你的设备访问该公开商品页，读取页面里的标题、品牌、型号、价格等结构化信息用于预填，不经过我们的服务器，也不发送给 AI。该商品页所属网站会看到你的 IP 地址等常规网络信息，其处理规则适用该网站自己的隐私政策。</p>
+  </section>
+
+  <section>
+    <h2>五、我们不收集的信息</h2>
+    <ul>
+      <li>你本人的姓名、住址、身份证件等身份信息（本 App 无账号体系）；</li>
+      <li>设备标识符（IDFA、IDFV 等）、位置信息、通讯录、剪贴板；</li>
+      <li>使用习惯、行为分析或崩溃统计（本 App 不接入任何第三方统计 / 分析 / 广告 SDK）；</li>
+      <li>相册中的其他照片（只读取你主动选择的那一张）。</li>
+    </ul>
+    <p>本 App 不做跨 App 追踪，不请求 App Tracking Transparency 授权。</p>
+  </section>
+
+  <section>
+    <h2>六、第三方服务</h2>
+    <ul>
+      <li><strong>DeepSeek</strong>：AI 文本生成与名片文字结构化（见第三节）；</li>
+      <li><strong>阿里云函数计算</strong>：仅作为 AI 请求的转发代理，不落库、不做分析；</li>
+      <li><strong>Apple</strong>：系统相册选择器、日历写入、本地通知与系统备份 / iCloud 备份（由你自行开启，不属我们主动上传）。</li>
+    </ul>
+    <p>除上述服务外，我们不与其他第三方共享你的信息，也不接入广告、推送或统计 SDK。</p>
+  </section>
+
+  <section>
+    <h2>七、设备权限</h2>
+    <p>只有你使用对应功能、并由系统弹窗向你请求授权后，App 才会访问下列能力：</p>
+    <ul>
+      <li><strong>相机</strong>：拍摄合作商名片用于识别；非必需，可手动录入；</li>
+      <li><strong>相册</strong>：只读取你主动选择的名片照片，不扫描相册；非必需；</li>
+      <li><strong>日历（完整访问）</strong>：在你主动开启「同步到日历」后，把付款到期与明日安排写入系统日历；只写入和更新本 App 自己的提醒事件，不读取、不分析你日历中的其他日程；默认关闭；</li>
+      <li><strong>通知</strong>：付款到期、明日安排的本地提醒；可在设置中关闭。</li>
+    </ul>
+    <p>本 App 不请求麦克风、定位、通讯录、蓝牙、HealthKit、HomeKit 等权限。</p>
+  </section>
+
+  <section>
+    <h2>八、备份、导出与保存期限</h2>
+    <p>你可以在「设置 → 数据安全 → 备份与恢复」导出整库备份包（<code>.renovationbackup</code>），也可以在预算页导出 CSV 报表。备份包与导出文件只在你选择的保存位置（如「文件」App、iCloud Drive）由你保管与分享，我们无法访问，请自行确认保存位置的安全性。</p>
+    <p>App 在重建数据库或恢复备份前，会自动把旧数据留在本机沙盒的隔离目录；你可以在同一页面把「旧数据」导出留档或删除，App 内不能直接读回。</p>
+    <p>本地数据的保存期限由你决定：删除对应项目或条目即删除，删除 App 即清除。AI 请求在返回结果后即结束，我们不保存请求与结果。</p>
+  </section>
+
+  <section>
+    <h2>九、你的权利</h2>
+    <p>你可以在 App 内访问与更正全部业务数据，删除单个项目或条目，导出备份包与报表，并通过关闭 AI 功能、关闭系统权限撤回相应同意。由于本 App 无账号体系，我们侧没有你的个人信息副本可供查询或导出；如你对本政策或数据处理有疑问，可通过下方邮箱联系我们，我们会在 15 个工作日内答复。</p>
+  </section>
+
+  <section>
+    <h2>十、未成年人</h2>
+    <p>本 App 面向成年装修业主，不专门面向儿童，也不主动收集未满 14 周岁儿童的个人信息。如你是儿童的父母或监护人，请指导儿童使用或避免其使用本 App。</p>
+  </section>
+
+  <section>
+    <h2>十一、政策变更</h2>
+    <p>本政策可能随功能变化更新。重大变更会在 App 更新说明中提示，并在本页更新「最后更新」日期；继续使用即表示接受更新后的政策，建议你定期查看本页。</p>
+  </section>
+
+  <section>
+    <h2>十二、联系我们与投诉</h2>
+    <p>邮箱：<a href="mailto:ialoe@163.com">ialoe@163.com</a>；问题反馈：<a href="https://gitee.com/mrkuosir/renovation/issues">Gitee Issues</a>。</p>
+    <p>如你认为我们的处理损害了你的合法权益，也可以向网信、工信、市场监管等主管部门投诉或举报。</p>
+  </section>
+
+  <section>
+    <h2>十三、适用范围与法律适用</h2>
+    <p>本政策适用于「装修管家」iOS App（iPhone，iOS 26.0 及以上，上架区域为中国大陆）。它不适用于你通过链接访问的第三方网站或服务。本政策的解释与执行适用中华人民共和国法律。</p>
   </section>
 
   <footer>
